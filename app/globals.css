@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #166534;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #C4FFCC;
+  --color-on-primary-container: #00210B;
+
+  --color-secondary: #22C55E;
+  --color-on-secondary: #002109;
+  --color-secondary-container: #C5FFC9;
+  --color-on-secondary-container: #002109;
+
+  --color-accent: #FACC15;
+  --color-on-accent: #231B00;
+  --color-accent-container: #FFF0CA;
+  --color-on-accent-container: #231B00;
+
+  --color-surface: #F8FAF8;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F1F6F0;
+  --color-surface-container: #EAF4E7;
+  --color-surface-container-high: #DBE5D9;
+
+  --color-on-surface: #1F2937;
+  --color-on-surface-variant: #4B5563;
+  --color-outline: #6C766C;
+  --color-outline-variant: #DBE5D9;
+
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFEDEA;
+  --color-on-error-container: #410002;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFF0CA;
+  --color-on-warning-container: #231B00;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 24px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Fonts */
+  --font-display: var(--font-alata), sans-serif;
+  --font-headline: var(--font-alata), sans-serif;
+  --font-title: var(--font-instrument-sans), sans-serif;
+  --font-body: var(--font-instrument-sans), sans-serif;
+  --font-label: var(--font-instrument-sans), sans-serif;
+  --font-mono: var(--font-spline-sans-mono), monospace;
+
+  /* Typography Scale */
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 400;
+
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 24px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 400;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-title-sm: 14px;
+  --text-title-sm--line-height: 20px;
+  --text-title-sm--letter-spacing: 0px;
+  --text-title-sm--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+}

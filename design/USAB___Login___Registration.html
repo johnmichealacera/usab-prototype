@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USAB — Sign In &amp; Registration</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1dd53d80c75b4f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#166534',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C4FFCC',
+        'on-primary-container': '#00210B',
+        'secondary': '#22C55E',
+        'on-secondary': '#002109',
+        'secondary-container': '#C5FFC9',
+        'on-secondary-container': '#002109',
+        'accent': '#FACC15',
+        'on-accent': '#231B00',
+        'accent-container': '#FFF0CA',
+        'on-accent-container': '#231B00',
+        'surface': '#F8FAF8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F6F0',
+        'surface-container': '#EAF4E7',
+        'surface-container-high': '#DBE5D9',
+        'on-surface': '#1F2937',
+        'on-surface-variant': '#4B5563',
+        'outline': '#6C766C',
+        'outline-variant': '#DBE5D9',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410002',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0CA',
+        'on-warning-container': '#231B00',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between p-gutter-md lg:p-gutter-xl">
+    <!-- Minimal Auth Header -->
+    <header class="max-w-5xl w-full mx-auto flex items-center justify-between">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm">
+        <span class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none">USAB</span>
+          <span class="font-label text-label-sm text-on-surface-variant mt-0.5">Socorro NHS Pilot</span>
+        </div>
+      </a>
+      <a href="../landing/Landing.html" class="font-label text-label-md text-primary hover:underline">Back to Home</a>
+    </header>
+
+    <!-- Centered Auth Card -->
+    <main class="max-w-md w-full mx-auto my-gutter-xl bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Mode Switcher Tabs -->
+      <div class="grid grid-cols-3 p-1 rounded-DEFAULT bg-surface-container border border-outline-variant" role="tablist">
+        <button type="button" id="auth-tab-login" onclick="switchAuth(&#39;login&#39;)" class="py-2 rounded-sm bg-surface-container-lowest text-on-surface font-label text-label-md shadow-sm">Log In</button>
+        <button type="button" id="auth-tab-register" onclick="switchAuth(&#39;register&#39;)" class="py-2 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Register</button>
+        <button type="button" id="auth-tab-recover" onclick="switchAuth(&#39;recover&#39;)" class="py-2 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Recover</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <form id="panel-login" onsubmit="event.preventDefault(); window.location.href=&#39;../user-dashboard/UserDashboard.html&#39;;" class="flex flex-col gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-md text-on-surface">Welcome back</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Sign in to your SONHS student or coordinator account.</p>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">School Email or Student ID</span>
+          <input type="email" required value="maya.santos@sonhs.edu.ph" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">Password</span>
+          <input type="password" required value="••••••••••" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <div class="flex items-center justify-between text-body-sm">
+          <label class="inline-flex items-center gap-2 text-on-surface-variant">
+            <input type="checkbox" checked class="rounded-sm border-outline-variant text-primary focus:ring-primary">
+            <span>Keep me signed in</span>
+          </label>
+          <button type="button" onclick="switchAuth(&#39;recover&#39;)" class="font-label text-label-sm text-primary hover:underline">Forgot password?</button>
+        </div>
+
+        <button type="submit" class="w-full py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-success transition-colors duration-state-change">Sign In to USAB</button>
+
+        <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+          <span class="font-body text-body-sm text-on-surface-variant">Prototype quick-enter:</span>
+          <a href="../admin-dashboard/AdminDashboard.html" class="font-label text-label-sm text-primary hover:underline">Admin Portal →</a>
+        </div>
+      </form>
+
+      <!-- REGISTER FORM -->
+      <form id="panel-register" onsubmit="event.preventDefault(); window.location.href=&#39;../user-dashboard/UserDashboard.html&#39;;" class="hidden flex-col gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-md text-on-surface">Create USAB Account</h1>
+          <p class="font-body text-body-md text-on-surface-variant">For SONHS students (15+) and Socorro community members.</p>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">Full Name</span>
+          <input type="text" required placeholder="e.g., Maya Santos" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+        </label>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface">Role</span>
+            <select class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+              <option>SONHS Student</option>
+              <option>Community Member</option>
+              <option>Teacher / Adviser</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface">Grade &amp; Section</span>
+            <input type="text" placeholder="Grade 10 - Narra" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">Email Address</span>
+          <input type="email" required placeholder="you@sonhs.edu.ph" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">Password</span>
+          <input type="password" required placeholder="At least 8 characters" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+        </label>
+
+        <button type="submit" class="w-full py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-success transition-colors duration-state-change">Create Account</button>
+      </form>
+
+      <!-- PASSWORD RECOVERY FORM -->
+      <form id="panel-recover" onsubmit="event.preventDefault(); alert(&#39;Prototype reset link sent to your email.&#39;); switchAuth(&#39;login&#39;);" class="hidden flex-col gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-md text-on-surface">Reset Password</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Enter your registered email and we will send recovery instructions.</p>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-on-surface">Email Address</span>
+          <input type="email" required placeholder="maya.santos@sonhs.edu.ph" class="w-full px-3 py-2.5 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-body-md text-on-surface">
+        </label>
+
+        <button type="submit" class="w-full py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-success transition-colors duration-state-change">Send Reset Link</button>
+      </form>
+    </main>
+
+    <footer class="max-w-5xl w-full mx-auto text-center">
+      <p class="font-body text-body-sm text-on-surface-variant">USAB Prototype · Demonstration Authentication UI</p>
+    </footer>
+  </div>
+
+  <script>
+    function switchAuth(mode) {
+      ['login', 'register', 'recover'].forEach(m => {
+        const isCurrent = m === mode;
+        const panel = document.getElementById('panel-' + m);
+        panel.classList.toggle('hidden', !isCurrent);
+        panel.classList.toggle('flex', isCurrent);
+        document.getElementById('auth-tab-' + m).className = isCurrent
+          ? 'py-2 rounded-sm bg-surface-container-lowest text-on-surface font-label text-label-md shadow-sm'
+          : 'py-2 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md';
+      });
+    }
+    if (window.location.hash === '#register') switchAuth('register');
+  </script>
+
+
+</body></html>

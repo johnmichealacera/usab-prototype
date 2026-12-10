@@ -1,0 +1,6 @@
+{
+  "name": "USAB",
+  "description": "Youth-led waste segregation, AI waste identification, eco-challenges, and community sustainability platform for Socorro, Surigao del Norte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
